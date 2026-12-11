@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Timetable</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7f2;
+            color: #344b3b;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #527c64;
+        }
+
+        a {
+            color: #527c64;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .timetable {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            overflow-x: auto;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+        }
+
+        th, td {
+            padding: 18px 12px;
+            text-align: center;
+            border: 1px solid #e1e9df;
+        }
+
+        th {
+            background: #648b70;
+            color: white;
+        }
+
+        td {
+            background: #fbfdfb;
+        }
+
+        .break {
+            background: #eaf1e9;
+            color: #648b70;
+            font-weight: bold;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #527c64;
+        }
+
+        .note {
+            margin-top: 20px;
+            color: #718276;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>My Timetable</h1>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+    <section class="timetable">
+        <h2>Weekly Class Schedule</h2>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+
+            <tr>
+                <td>9:00 - 10:00</td>
+                <td>Mathematics</td>
+                <td>SPC</td>
+                <td>IWT</td>
+                <td>Mathematics</td>
+                <td>SPC</td>
+            </tr>
+
+            <tr>
+                <td>10:00 - 11:00</td>
+                <td>SPC</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>IWT</td>
+                <td>Physics</td>
+            </tr>
+
+            <tr>
+                <td>11:00 - 12:00</td>
+                <td class="break">Break</td>
+                <td class="break">Break</td>
+                <td class="break">Break</td>
+                <td class="break">Break</td>
+                <td class="break">Break</td>
+            </tr>
+
+            <tr>
+                <td>12:00 - 1:00</td>
+                <td>IWT</td>
+                <td>Physics</td>
+                <td>SPC</td>
+                <td>SPC</td>
+                <td>Mathematics</td>
+            </tr>
+
+            <tr>
+                <td>1:00 - 2:00</td>
+                <td>Physics</td>
+                <td>IWT</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>IWT</td>
+            </tr>
+        </table>
+
+        <p class="note">Note: This is a sample timetable. You can edit the subjects and timings.</p>
+    </section>
+
+</div>
+
+</body>
+</html>

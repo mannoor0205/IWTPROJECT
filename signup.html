@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Academic Planner</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e5f0e7, #f7faf6);
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            width: 850px;
+            max-width: 100%;
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(38, 59, 50, 0.12);
+        }
+
+        .left {
+            width: 42%;
+            background: #527d62;
+            color: white;
+            padding: 45px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .left .icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .left h1 {
+            font-size: 29px;
+            margin-bottom: 15px;
+        }
+
+        .left p {
+            line-height: 1.7;
+            color: #edf5ee;
+        }
+
+        .right {
+            width: 58%;
+            padding: 40px;
+        }
+
+        .right h2 {
+            color: #263b32;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #888;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        label {
+            display: block;
+            color: #354b3d;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 17px;
+            border: 1px solid #d5dfd6;
+            border-radius: 7px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #527d62;
+            box-shadow: 0 0 5px rgba(82, 125, 98, 0.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            background: #527d62;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        button:hover {
+            background: #3e654d;
+        }
+
+        .login {
+            text-align: center;
+            margin-top: 22px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        .login a {
+            color: #527d62;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .login a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .left, .right {
+                width: 100%;
+            }
+
+            .left {
+                padding: 30px 20px;
+            }
+
+            .right {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <div class="icon">📚</div>
+            <h1>Academic Planner</h1>
+            <p>Plan your day, organize your tasks and stay on track with your academic goals.</p>
+        </div>
+
+        <div class="right">
+
+            <h2>Create Account</h2>
+            <p class="subtitle">Start organizing your academic life today!</p>
+
+            <form action="login.html" method="get">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password" required>
+
+                <label for="confirm">Confirm Password</label>
+                <input type="password" id="confirm" placeholder="Re-enter your password" required>
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+            <div class="login">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

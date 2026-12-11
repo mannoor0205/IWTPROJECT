@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7f2;
+            color: #344b3b;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            color: #527c64;
+        }
+
+        a {
+            color: #527c64;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .timer-card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        .timer-circle {
+            width: 220px;
+            height: 220px;
+            border: 10px solid #dce9dc;
+            border-top-color: #648b70;
+            border-radius: 50%;
+            margin: 25px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .time {
+            font-size: 45px;
+            font-weight: bold;
+            color: #527c64;
+        }
+
+        .session {
+            color: #718276;
+            margin-top: 10px;
+        }
+
+        .sessions {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .session-card {
+            flex: 1;
+            background: white;
+            padding: 22px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+        }
+
+        .session-card h3 {
+            color: #648b70;
+            margin-bottom: 10px;
+        }
+
+        .session-card p {
+            color: #718276;
+        }
+
+        @media (max-width: 600px) {
+            .sessions {
+                flex-direction: column;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Study Timer</h1>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+    <section class="timer-card">
+
+        <h2>Focus on Your Goals</h2>
+        <p class="session">Pomodoro Study Session</p>
+
+        <div class="timer-circle">
+            <div class="time">25:00</div>
+        </div>
+
+        <h3>Time to Focus!</h3>
+        <p class="session">Take one task at a time.</p>
+
+    </section>
+
+    <section class="sessions">
+
+        <div class="session-card">
+            <h3>Study Time</h3>
+            <p>25 Minutes</p>
+        </div>
+
+        <div class="session-card">
+            <h3>Short Break</h3>
+            <p>5 Minutes</p>
+        </div>
+
+        <div class="session-card">
+            <h3>Long Break</h3>
+            <p>15 Minutes</p>
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>

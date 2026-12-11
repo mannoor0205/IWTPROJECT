@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Manager</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7f2;
+            color: #344b3b;
+            padding: 30px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #527c64;
+        }
+
+        a {
+            color: #527c64;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .assignment-form, .assignment-list {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 7px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d5e1d5;
+            border-radius: 8px;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 12px 22px;
+            background: #648b70;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .assignment {
+            background: #f3f7f2;
+            padding: 16px;
+            border-radius: 10px;
+            margin-top: 12px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .status {
+            color: #648b70;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Assignment Manager</h1>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+    <section class="assignment-form">
+        <h2>Add New Assignment</h2>
+
+        <form action="#" method="get">
+            <label>Assignment Name</label>
+            <input type="text" placeholder="Enter assignment name" required>
+
+            <label>Subject</label>
+            <select required>
+                <option value="">Select Subject</option>
+                <option>Mathematics</option>
+                <option>Programming in C</option>
+                <option>Web Development</option>
+                <option>Physics</option>
+            </select>
+
+            <label>Due Date</label>
+            <input type="date" required>
+
+            <button type="submit">Add Assignment</button>
+        </form>
+    </section>
+
+    <section class="assignment-list">
+        <h2>My Assignments</h2>
+
+        <div class="assignment">
+            <div>
+                <h3>HTML Mini Project</h3>
+                <p>Subject: Web Development</p>
+                <p>Due: 12 December</p>
+            </div>
+            <span class="status">Pending</span>
+        </div>
+
+        <div class="assignment">
+            <div>
+                <h3>C Programming Practice</h3>
+                <p>Subject: Programming in C</p>
+                <p>Due: 15 December</p>
+            </div>
+            <span class="status">Pending</span>
+        </div>
+
+        <div class="assignment">
+            <div>
+                <h3>Maths Worksheet</h3>
+                <p>Subject: Mathematics</p>
+                <p>Due: 18 December</p>
+            </div>
+            <span class="status">Completed</span>
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>

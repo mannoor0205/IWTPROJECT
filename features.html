@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner - Features</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f2;
+        }
+
+        .features {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            color: #263b32;
+            margin-bottom: 12px;
+        }
+
+        .feature-subtitle {
+            color: #777;
+            margin-bottom: 40px;
+        }
+
+        .feature-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-card {
+            background-color: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #527d62;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            color: #777;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .feature-card a {
+            display: inline-block;
+            background-color: #527d62;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+        }
+
+        .feature-card a:hover {
+            background-color: #3e654d;
+        }
+
+        @media (max-width: 750px) {
+            .feature-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="features" id="features">
+
+        <h2>Explore Our Features</h2>
+
+        <p class="feature-subtitle">
+            Everything you need to organize your academic life in one place.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Syllabus Tracker</h3>
+                <p>Track your syllabus progress and keep a record of completed topics.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h3>Assignment Manager</h3>
+                <p>Organize assignments and keep track of your academic tasks.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>Study Timetable</h3>
+                <p>Plan your daily study schedule and manage your time effectively.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⏱️</div>
+                <h3>Study Timer</h3>
+                <p>Stay focused and make your study sessions more productive.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📖</div>
+                <h3>Digital Notes</h3>
+                <p>Keep your important study notes organized in one place.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Attendance Tracker</h3>
+                <p>Monitor your class attendance and keep track of your progress.</p>
+                <a href="signup.html">Explore More</a>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

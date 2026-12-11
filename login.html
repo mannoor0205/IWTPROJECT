@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | Academic Planner</title>
+    
+   <link rel="icon" href="Dreamy Study Planner Emblem.png" type="image/png">
+
+  </head>
+    <style>
+      
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf4eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .login-container {
+            display: flex;
+            width: 800px;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Left Side */
+
+        .welcome-section {
+            background-color: #638c68;
+            color: white;
+            width: 45%;
+            padding: 50px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .welcome-section h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .welcome-section p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .book-icon {
+            font-size: 65px;
+            margin-bottom: 25px;
+        }
+
+        /* Right Side */
+
+        .form-section {
+            width: 55%;
+            padding: 50px 40px;
+        }
+
+        .form-section h2 {
+            color: #365c3b;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #888;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        label {
+            display: block;
+            color: #444;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #d5ddd3;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #638c68;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 13px;
+            background-color: #638c68;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background-color: #456b4a;
+        }
+
+        .bottom-text {
+            text-align: center;
+            margin-top: 25px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        .bottom-text a {
+            color: #527b57;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Mobile Design */
+
+        @media (max-width: 650px) {
+
+            .login-container {
+                width: 90%;
+                flex-direction: column;
+            }
+
+            .welcome-section,
+            .form-section {
+                width: 100%;
+            }
+
+            .welcome-section {
+                padding: 35px 25px;
+            }
+
+            .form-section {
+                padding: 35px 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- Welcome Section -->
+
+        <div class="welcome-section">
+
+            <div class="book-icon">📚</div>
+
+            <h1>Academic Planner</h1>
+
+            <p>
+                Organise your studies, manage your tasks
+                and make every study session count.
+            </p>
+
+        </div>
+
+
+        <!-- Login Form -->
+
+        <div class="form-section">
+
+            <h2>Welcome Back!</h2>
+
+            <p class="subtitle">
+                Login to access your student dashboard.
+            </p>
+
+<form action="dashboard.html" method="get">
+
+    <label>Email Address</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+
+    <label>Password</label>
+    <input type="password" name="password" placeholder="Enter your password" required>
+
+    <button type="submit">Login</button>
+
+</form>
+
+
+            </form>
+
+            <p class="bottom-text">
+                New student?
+                <a href="#register">Create an account</a>
+            </p>
+
+        </div>
+
+    </div>
+    <form action="dashboard.html" method="get"></form>
+
+</body>
+</html>
